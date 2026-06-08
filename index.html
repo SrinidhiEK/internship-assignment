@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front End Developer Internship Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>Benja Portfolio</h2>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-target="task1">
+                    <span class="nav-num">01</span> ICICI Card Replica
+                </button>
+                <button class="nav-btn" data-target="task2">
+                    <span class="nav-num">02</span> Video Chapters
+                </button>
+                <button class="nav-btn" data-target="task3">
+                    <span class="nav-num">03</span> Lead Capture Form
+                </button>
+                <button class="nav-btn" data-target="task4">
+                    <span class="nav-num">04</span> Automated Chapters
+                </button>
+            </nav>
+        </aside>
+
+        <main class="content-area">
+            <section id="task1" class="task-panel active">
+                <div class="panel-header">
+                    <h1>Task 1: Exclusive Privileges</h1>
+                    <p>Pixel-perfect custom 3D Coverflow slider made without external libraries.</p>
+                </div>
+                <div class="icici-section-wrapper">
+                    <div class="icici-container">
+                        <h2 class="icici-title">Exclusive Privileges</h2>
+                        <div class="coverflow-viewport">
+                            <button class="slider-arrow arrow-left" id="prevSlide">&#x2039;</button>
+                            <div class="slider-container" id="sliderContainer">
+                                <div class="slider-item">
+                                    <div class="card-inner">
+                                        <div class="card-content">
+                                            <p class="tagline-top">Get</p>
+                                            <h3 class="highlight-orange">ACTIVATION VOUCHER</h3>
+                                            <p class="tagline-sub">with</p>
+                                            <p class="benefit-amount">Flat ₹1,200/- off</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <div class="partner-logo ixigo-logo">ixigo</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slider-item">
+                                    <div class="card-inner">
+                                        <div class="card-content">
+                                            <p class="tagline-top">Get</p>
+                                            <h3 class="highlight-orange">ACTIVATION VOUCHER</h3>
+                                            <p class="tagline-sub">with up to</p>
+                                            <p class="benefit-amount">₹1,500/- off*</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <div class="partner-logo reliance-logo">reliance digital</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slider-item">
+                                    <div class="card-inner">
+                                        <div class="card-content">
+                                            <h3 class="highlight-brown">ENJOY BENEFITS</h3>
+                                            <p class="tagline-sub">worth up to</p>
+                                            <p class="benefit-amount">₹500/- off*</p>
+                                            <p class="tagline-bottom-text">on your tickets.</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <div class="partner-logo bms-logo">book<span>my</span>show</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slider-item">
+                                    <div class="card-inner pattern-bg">
+                                        <div class="card-content">
+                                            <p class="tagline-top">Avail</p>
+                                            <h3 class="highlight-orange">APPLE OFFER</h3>
+                                            <p class="tagline-sub">with up to</p>
+                                            <p class="benefit-amount">₹7,000/- off</p>
+                                        </div>
+                                        <div class="card-footer">
+                                            <div class="partner-logo apple-logo">Authorized Reseller</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="slider-arrow arrow-right" id="nextSlide">&#x203A;</button>
+                        </div>
+                        <div class="slider-pagination" id="sliderPagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="task2" class="task-panel">
+                <div class="panel-header">
+                    <h1>Task 2: Video Chapters Carousel</h1>
+                    <p>Synchronized interactive custom navigation timeline paired with an active API player.</p>
+                </div>
+                <div class="carousel-layout">
+                    <div class="video-window-box">
+                        <div class="iframe-embed-container">
+                            <div id="task2Player"></div>
+                        </div>
+                        <div class="carousel-meta-controls">
+                            <button class="carousel-nav-btn" id="prevVideoBtn">&larr; Previous Property</button>
+                            <h3 id="currentVideoTitle">Loading Video Info...</h3>
+                            <button class="carousel-nav-btn" id="nextVideoBtn">Next Property &rarr;</button>
+                        </div>
+                    </div>
+                    <div class="chapters-sidebar">
+                        <div class="sidebar-header">
+                            <h3>Interactive Navigation</h3>
+                            <div class="sync-badge">Live Sync</div>
+                        </div>
+                        <div class="chapters-list" id="chaptersContainer"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="task3" class="task-panel">
+                <div class="panel-header">
+                    <h1>Task 3: Dynamic Lead Capture</h1>
+                    <p>Monetization overlay engineered to safely intercept playback exactly at the 6-second threshold.</p>
+                </div>
+                <div class="lead-player-layout">
+                    <div class="video-window-box relative-box">
+                        <div class="iframe-embed-container">
+                            <div id="task3Player"></div>
+                        </div>
+                        <div class="form-overlay-modal" id="leadCaptureModal">
+                            <div class="modal-glass-card">
+                                <div class="modal-form-header">
+                                    <h2>Exclusive Developer Presentation</h2>
+                                    <p>Unlock architectural blueprints and priority scheduling information by registering below.</p>
+                                </div>
+                                <form id="leadGenerationForm" onsubmit="return false;">
+                                    <div class="form-input-group">
+                                        <label>Full Name</label>
+                                        <input type="text" id="leadName" required placeholder="John Doe">
+                                    </div>
+                                    <div class="form-input-group">
+                                        <label>Email Address</label>
+                                        <input type="email" id="leadEmail" required placeholder="john@example.com">
+                                    </div>
+                                    <div class="form-input-group">
+                                        <label>Phone Number</label>
+                                        <input type="tel" id="leadPhone" required placeholder="+91 98765 43210">
+                                    </div>
+                                    <div class="form-action-row">
+                                        <button type="button" class="btn-skip" id="skipFormBtn">Skip Presentation</button>
+                                        <button type="submit" class="btn-submit" id="submitFormBtn">Submit Details</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="status-sidebar">
+                        <h3>Automation Logic Status</h3>
+                        <div class="status-row">
+                            <span>Playback Tracker:</span>
+                            <strong id="liveTimerStatus">0.0s</strong>
+                        </div>
+                        <div class="status-row">
+                            <span>Trigger Lock Status:</span>
+                            <strong id="lockStatus">Armed (6s Trigger)</strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="task4" class="task-panel">
+                <div class="panel-header">
+                    <h1>Task 4: Automated Chapter Generator</h1>
+                    <p>Algorithmic pacing analyzer designed to split YouTube links into structurally clean embed codes.</p>
+                </div>
+                <div class="generator-container">
+                    <div class="input-card">
+                        <div class="form-input-group">
+                            <label>Provide YouTube Video URL</label>
+                            <input type="text" id="targetYoutubeUrl" placeholder="https://www.youtube.com/watch?v=RJTCAL1DRro">
+                        </div>
+                        <button class="btn-submit w-100" id="generateChaptersBtn">Analyze & Construct Blueprint</button>
+                    </div>
+                    <div class="generator-output-grid" id="generatorOutputSplit" style="display: none;">
+                        <div class="output-block">
+                            <h3>YouTube Description Timeline</h3>
+                            <textarea id="ytDescriptionOutput" readonly rows="8"></textarea>
+                        </div>
+                        <div class="output-block">
+                            <h3>Deployable Standalone Code Object</h3>
+                            <textarea id="htmlEmbedOutput" readonly rows="8"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
